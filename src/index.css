@@ -1,0 +1,167 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #ffffff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+
+  /* --accent: #6d63ff;
+  --accent-hover: #4f46e5; */
+
+  --shadow:
+    rgba(0, 0, 0, 0.08) 0 10px 20px -5px,
+    rgba(0, 0, 0, 0.04) 0 4px 6px -2px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+
+  color: var(--text);
+  background: #f6f7fb;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* DARK MODE SUPPORT */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+
+    /* --accent: #a78bfa; */
+    /* --accent-hover: #8b5cf6; */
+  }
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: #f6f7fb;
+}
+
+/* ROOT FIX (IMPORTANT) */
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: var(--text);
+}
+
+/* LINKS */
+
+a {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* BUTTONS */
+
+button {
+  cursor: pointer;
+  font-family: var(--sans);
+}
+
+/* SCROLLBAR (Optional Nice UI) */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+
+/* UTILITY CLASSES */
+
+.main-wrapper {
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD STYLE (Reusable for blog posts) */
+
+.card-modern {
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.card-modern:hover {
+  transform: translateY(-4px);
+}
+
+/* INPUT STYLING */
+
+input,
+textarea {
+  font-family: var(--sans);
+  outline: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .main-wrapper {
+    padding: 15px;
+  }
+}

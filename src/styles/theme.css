@@ -1,0 +1,46 @@
+body{
+    background-color:#f6f7fb;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar-custom{
+    background:white;
+    border-bottom:1px solid #eee;
+}
+
+/* Logo */
+.logo{
+    font-weight:700;
+    font-size:22px;
+    color:#222;
+}
+
+/* Buttons */
+.btn-primary{
+    background:#6C63FF;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#5a52e0;
+}
+
+/* Cards */
+
+.post-card{
+    border:none;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.post-card:hover{
+    transform:translateY(-4px);
+}
+
+/* Hero section */
+
+.hero{
+    padding:40px 0;
+}

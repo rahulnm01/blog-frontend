@@ -1,0 +1,43 @@
+.view-post{
+    width:100%;
+  }
+  
+  /* Container */
+  
+  .view-container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+  }
+  
+  /* Title */
+  
+  .post-title{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+  
+  /* Description */
+  
+  .post-description{
+    color:#6b7280;
+    margin-bottom:20px;
+    font-size:16px;
+  }
+  
+  /* Content */
+  
+  .post-content{
+    line-height:1.7;
+    font-size:16px;
+    margin-bottom:40px;
+  }
+  
+  /* Responsive */
+  
+  @media(max-width:768px){
+    .post-title{
+      font-size:26px;
+    }
+  }
